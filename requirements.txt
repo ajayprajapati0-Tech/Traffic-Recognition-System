@@ -1,0 +1,5 @@
+opencv-python
+tensorflow
+numpy
+pyttsx3
+pytesseract
